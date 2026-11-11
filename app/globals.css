@@ -5,14 +5,37 @@ body {
   align-items: center;
   justify-content: center;
   font-family: Arial, Helvetica, sans-serif;
+  color: #1f2328;
+  background: #ffffff;
 }
 
-ul {
-  list-style: none;
-  padding: 0;
-  margin: 0;
+.container {
+  max-width: 640px;
+  padding: 2rem 1rem;
   text-align: center;
-  font-size: 4rem;
+}
+
+h1 {
+  margin: 0 0 1rem;
+  font-size: 2.5rem;
+}
+
+.description {
+  margin: 0 0 1.5rem;
+  font-size: 1.25rem;
+  line-height: 1.5;
+}
+
+.total {
+  margin: 0 0 1.5rem;
+  color: #59636e;
+}
+
+.total strong {
+  color: #1f2328;
+}
+
+a {
+  color: #0969da;
   font-weight: bold;
-  text-transform: uppercase;
 }
