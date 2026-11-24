@@ -14,27 +14,27 @@ O código não mudou desde a última medição (continua em `4aff911`). Por isso
 
 ## Servidor e JavaScript
 
-| Métrica | Antes (17/11) | Depois (17/11) | Antes (hoje) | Depois (hoje) |
-|---|---|---|---|---|
-| Resposta do servidor, mediana de 30 requisições | 70,0 ms | 1,8 ms | 57,3 ms | **2,3 ms** |
-| Pior resposta nessas 30 | 151,6 ms | 3,4 ms | 130,8 ms | **6,0 ms** |
-| JavaScript inicial (gzip) | 183,4 KB | 181,7 KB | 183,4 KB | 181,7 KB |
+| Métrica                                         | Antes (17/11) | Depois (17/11) | Antes (hoje) | Depois (hoje) |
+| ----------------------------------------------- | ------------- | -------------- | ------------ | ------------- |
+| Resposta do servidor, mediana de 30 requisições | 70,0 ms       | 1,8 ms         | 57,3 ms      | **2,3 ms**    |
+| Pior resposta nessas 30                         | 151,6 ms      | 3,4 ms         | 130,8 ms     | **6,0 ms**    |
+| JavaScript inicial (gzip)                       | 183,4 KB      | 181,7 KB       | 183,4 KB     | 181,7 KB      |
 
 ## Computador sem limitação de rede (mediana de 9 cargas)
 
-| Métrica | Antes (17/11) | Depois (17/11) | Antes (hoje) | Depois (hoje) |
-|---|---|---|---|---|
-| Resposta do servidor | 153 ms | 15 ms | 62 ms | **13 ms** |
-| LCP (quando o conteúdo principal aparece) | 288 ms | 156 ms | 160 ms | **132 ms** |
-| Pior LCP nas 9 cargas | n/d | n/d | 624 ms | **180 ms** |
-| Carregamento completo | 365 ms | 243 ms | 227 ms | 210 ms |
+| Métrica                                   | Antes (17/11) | Depois (17/11) | Antes (hoje) | Depois (hoje) |
+| ----------------------------------------- | ------------- | -------------- | ------------ | ------------- |
+| Resposta do servidor                      | 153 ms        | 15 ms          | 62 ms        | **13 ms**     |
+| LCP (quando o conteúdo principal aparece) | 288 ms        | 156 ms         | 160 ms       | **132 ms**    |
+| Pior LCP nas 9 cargas                     | n/d           | n/d            | 624 ms       | **180 ms**    |
+| Carregamento completo                     | 365 ms        | 243 ms         | 227 ms       | 210 ms        |
 
 ## Celular simulado (4G lenta, CPU 4× mais lenta)
 
-| Métrica | Antes (17/11) | Depois (17/11) | Antes (hoje) | Depois (hoje) |
-|---|---|---|---|---|
-| LCP | 1.252 ms | 1.252 ms | 1.232 ms | 1.240 ms |
-| CLS (layout que se mexe) | 0,00 | 0,00 | 0,00 | 0,00 |
+| Métrica                  | Antes (17/11) | Depois (17/11) | Antes (hoje) | Depois (hoje) |
+| ------------------------ | ------------- | -------------- | ------------ | ------------- |
+| LCP                      | 1.252 ms      | 1.252 ms       | 1.232 ms     | 1.240 ms      |
+| CLS (layout que se mexe) | 0,00          | 0,00           | 0,00         | 0,00          |
 
 ## O que mudou em relação a 17/11
 
