@@ -15,13 +15,18 @@ Este arquivo orienta agentes de IA ao trabalhar neste repositório.
 ## Comandos
 
 ```bash
-npm install     # instala dependências
-npm run dev     # servidor de desenvolvimento
-npm run build   # build de produção
-npm run start   # servidor de produção (após o build)
+npm install          # instala dependências
+npm run dev          # servidor de desenvolvimento
+npm run build        # build de produção
+npm run start        # servidor de produção (após o build)
+npm run lint         # verifica o código com ESLint
+npm run format       # formata os arquivos com Prettier
+npm run format:check # verifica se os arquivos estão formatados
 ```
 
 ## Convenções
 
 - Idioma do conteúdo, da interface e das mensagens de commit: **português (pt-BR)**.
 - Mensagens de commit no imperativo e no presente (ex.: "Adiciona página de publicações").
+- Antes de commitar, rode `npm run lint` e `npm run format:check`. Os dois precisam passar.
+- A formatação fica por conta do Prettier, com a configuração padrão. Não formate manualmente nem crie regras de estilo no ESLint.
