@@ -32,9 +32,8 @@ export default async function Home() {
       <Confetti />
       <h1>Em construção</h1>
       <p className="description">
-        Estamos neste exato momento reconstruindo um lugar na internet para
-        quem trabalha com tecnologia e precisa consumir conteúdos com valor
-        concreto.
+        Estamos neste exato momento reconstruindo um lugar na internet para quem
+        trabalha com tecnologia e precisa consumir conteúdos com valor concreto.
       </p>
       <p className="total">
         {totalContents !== null ? (
