@@ -30,3 +30,4 @@ npm run format:check # verifica se os arquivos estão formatados
 - Mensagens de commit no imperativo e no presente (ex.: "Adiciona página de publicações").
 - Antes de commitar, rode `npm run lint` e `npm run format:check`. Os dois precisam passar.
 - A formatação fica por conta do Prettier, com a configuração padrão. Não formate manualmente nem crie regras de estilo no ESLint.
+- Mantenha este arquivo atualizado sem esperar pedido: ao adicionar ou mudar ferramentas, scripts, comandos ou convenções, atualize o `AGENTS.md` no mesmo commit.
