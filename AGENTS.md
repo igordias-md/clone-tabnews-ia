@@ -24,6 +24,10 @@ npm run format       # formata os arquivos com Prettier
 npm run format:check # verifica se os arquivos estão formatados
 ```
 
+## Documentação
+
+A pasta `docs/` guarda o histórico do projeto: medições de performance e o registro de aprendizados (`docs/aprendizados.md`). Consulte-a para entender decisões já tomadas e atualize o registro de aprendizados ao concluir etapas relevantes.
+
 ## Convenções
 
 - Idioma do conteúdo, da interface e das mensagens de commit: **português (pt-BR)**.
