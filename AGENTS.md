@@ -28,6 +28,8 @@ npm run format:check # verifica se os arquivos estão formatados
 
 A pasta `docs/` guarda o histórico do projeto: medições de performance e o registro de aprendizados (`docs/aprendizados.md`). Consulte-a para entender decisões já tomadas e atualize o registro de aprendizados ao concluir etapas relevantes.
 
+A pasta `estudos/` é o material de estudo pessoal do curso.dev, organizado por etapa (`estudos/curso-dev-deschamps.md`). Ela está no `.gitignore` e existe só na máquina local: nunca a adicione ao Git. Ao concluir uma nova etapa do projeto, acrescente uma seção no mesmo formato (conceitos, onde ver no código, perguntas para revisar e espaço para anotações) sem apagar as anotações existentes.
+
 ## Convenções
 
 - Idioma do conteúdo, da interface e das mensagens de commit: **português (pt-BR)**.
