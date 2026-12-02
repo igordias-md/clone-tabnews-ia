@@ -47,7 +47,7 @@ Sobre medir (`docs/medicao-performance-2026-11-18.md`):
 - **Prettier** com a configuração padrão, integrado ao ESLint via `eslint-config-prettier` para os dois não brigarem. Estilo é responsabilidade do Prettier, não de regras do ESLint.
 - **Husky + lint-staged** rodam `eslint --fix` e `prettier --write` só nos arquivos em stage a cada commit. O script `prepare: "husky"` ativa o hook automaticamente no `npm install`.
 - **Não pule o hook com `--no-verify`.** Se o commit é barrado, o certo é corrigir o erro.
-- **Cuidado com comandos que criam pastas por engano:** existe uma pasta `--help/` solta na raiz do projeto (ignorada pelo Git), provavelmente criada ao rodar `husky --help`, que o Husky 9 interpreta como nome de diretório. Pode ser apagada.
+- **Cuidado com comandos que criam pastas por engano:** apareceu uma pasta `--help/` solta na raiz do projeto (ignorada pelo Git), provavelmente criada ao rodar `husky --help`, que o Husky 9 interpreta como nome de diretório. Ela foi apagada em 02/12/2026.
 
 ## 4. Trabalhando com agentes de IA
 
