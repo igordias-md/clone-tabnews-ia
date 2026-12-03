@@ -36,5 +36,6 @@ A pasta `estudos/` é o material de estudo pessoal do curso.dev, organizado por 
 - Mensagens de commit no imperativo e no presente (ex.: "Adiciona página de publicações").
 - Antes de commitar, rode `npm run lint` e `npm run format:check`. Os dois precisam passar.
 - Um hook de pre-commit (Husky + lint-staged, configurado em `.husky/pre-commit` e na chave `lint-staged` do `package.json`) roda `eslint --fix` e `prettier --write` nos arquivos em stage e inclui as correções no commit. Se sobrar erro que não dá para corrigir sozinho, o commit é barrado: corrija o erro em vez de pular o hook com `--no-verify`.
+- Todo pull request roda o workflow `.github/workflows/linting.yaml` (GitHub Actions), com os jobs **ESLint** (`npm run lint`) e **Prettier** (`npm run format:check`). Os dois precisam passar.
 - A formatação fica por conta do Prettier, com a configuração padrão. Não formate manualmente nem crie regras de estilo no ESLint.
 - Mantenha este arquivo atualizado sem esperar pedido: ao adicionar ou mudar ferramentas, scripts, comandos ou convenções, atualize o `AGENTS.md` no mesmo commit.

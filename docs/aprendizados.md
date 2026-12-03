@@ -46,6 +46,7 @@ Sobre medir (`docs/medicao-performance-2026-11-18.md`):
 - **ESLint** com `eslint-config-next/core-web-vitals`, seguindo a documentação oficial do Next.js, no formato _flat config_ (`eslint.config.mjs`).
 - **Prettier** com a configuração padrão, integrado ao ESLint via `eslint-config-prettier` para os dois não brigarem. Estilo é responsabilidade do Prettier, não de regras do ESLint.
 - **Husky + lint-staged** rodam `eslint --fix` e `prettier --write` só nos arquivos em stage a cada commit. O script `prepare: "husky"` ativa o hook automaticamente no `npm install`.
+- **CI no GitHub Actions** (`.github/workflows/linting.yaml`): a cada pull request, os jobs **ESLint** e **Prettier** rodam em paralelo com `npm ci`. O hook local pode ser pulado; o CI é a garantia de que nada fora do padrão entra na `main`.
 - **Não pule o hook com `--no-verify`.** Se o commit é barrado, o certo é corrigir o erro.
 - **Cuidado com comandos que criam pastas por engano:** apareceu uma pasta `--help/` solta na raiz do projeto (ignorada pelo Git), provavelmente criada ao rodar `husky --help`, que o Husky 9 interpreta como nome de diretório. Ela foi apagada em 02/12/2026.
 
@@ -60,4 +61,4 @@ Sobre medir (`docs/medicao-performance-2026-11-18.md`):
 
 - Colocar o CSS crítico direto no HTML para melhorar o LCP no celular (sugestão da medição de 18/11).
 - Começar as funcionalidades do TabNews de fato (listagem de publicações, páginas de conteúdo).
-- Adicionar testes automatizados e rodar lint e testes em CI.
+- Adicionar testes automatizados e rodá-los no CI.
