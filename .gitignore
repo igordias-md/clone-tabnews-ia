@@ -3,3 +3,6 @@ node_modules
 
 # Anotações pessoais de estudo (ficam só na máquina local)
 estudos/
+
+# Registro de aprendizados (fica só na máquina local; o repositório é público)
+docs/aprendizados.md
