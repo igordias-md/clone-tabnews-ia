@@ -19,6 +19,7 @@ npm install          # instala dependências e ativa os hooks do Git (Husky)
 npm run dev          # servidor de desenvolvimento
 npm run build        # build de produção
 npm run start        # servidor de produção (após o build)
+npm test             # faz o build, sobe o servidor na porta 3100, roda os testes (Vitest) e desliga o servidor
 npm run lint         # verifica o código com ESLint
 npm run format       # formata os arquivos com Prettier
 npm run format:check # verifica se os arquivos estão formatados
@@ -37,5 +38,7 @@ A pasta `estudos/` é o material de estudo pessoal do curso.dev, organizado por 
 - Antes de commitar, rode `npm run lint` e `npm run format:check`. Os dois precisam passar.
 - Um hook de pre-commit (Husky + lint-staged, configurado em `.husky/pre-commit` e na chave `lint-staged` do `package.json`) roda `eslint --fix` e `prettier --write` nos arquivos em stage e inclui as correções no commit. Se sobrar erro que não dá para corrigir sozinho, o commit é barrado: corrija o erro em vez de pular o hook com `--no-verify`.
 - Todo pull request roda o workflow `.github/workflows/linting.yaml` (GitHub Actions), com os jobs **ESLint** (`npm run lint`) e **Prettier** (`npm run format:check`). Os dois precisam passar.
+- Todo pull request também roda o workflow `.github/workflows/tests.yaml`, com o job **Vitest** (`npm test`), que também precisa passar.
+- Os testes ficam em `tests/` e usam **Vitest** (`vitest.config.mjs`). O `tests/global-setup.js` sobe o build de produção com `next start` antes dos testes e encerra o servidor no fim. Os testes acessam o endereço do servidor com `inject("baseUrl")`.
 - A formatação fica por conta do Prettier, com a configuração padrão. Não formate manualmente nem crie regras de estilo no ESLint.
 - Mantenha este arquivo atualizado sem esperar pedido: ao adicionar ou mudar ferramentas, scripts, comandos ou convenções, atualize o `AGENTS.md` no mesmo commit.
