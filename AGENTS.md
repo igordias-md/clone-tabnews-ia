@@ -32,6 +32,10 @@ npm run services:down # remove o container do banco
 
 O banco de desenvolvimento é um **PostgreSQL 19.0** (`postgres:19.0-alpine`) rodando no Docker, definido em `infra/compose.yaml`. As credenciais ficam no `.env.development` (só valem para o banco local), que o Compose lê com `env_file`. O `services:up` espera o healthcheck (`pg_isready`) passar antes de liberar o terminal. O código acessa o banco pelo módulo `infra/database.js` (pacote `pg`), importado a partir da raiz graças ao `baseUrl` do `jsconfig.json`. O container não tem volume: ao rodar `services:down`, os dados são apagados.
 
+## Banco no Preview (Vercel)
+
+O ambiente **Preview** da Vercel (deploy de cada branch/PR) usa um Postgres do **Neon**, informado pela variável `DATABASE_URL` cadastrada no painel da Vercel. Quando a `DATABASE_URL` existe, o `infra/database.js` usa ela (com SSL ligado) no lugar das credenciais separadas `POSTGRES_*`. As URLs de Preview são protegidas pela Vercel Authentication: só abrem logado na conta.
+
 ## Documentação
 
 A pasta `docs/` guarda o histórico do projeto: medições de performance e o registro de aprendizados (`docs/aprendizados.md`). Consulte-a para entender decisões já tomadas e atualize o registro de aprendizados ao concluir etapas relevantes. O repositório é público, então o `docs/aprendizados.md` está no `.gitignore` e existe só na máquina local: nunca o adicione ao Git.
