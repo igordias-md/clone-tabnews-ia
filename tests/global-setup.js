@@ -20,6 +20,10 @@ async function waitForServer() {
 }
 
 export default async function setup({ provide }) {
+  // O `next start` roda em modo produção e não lê o `.env.development`.
+  // Carregando aqui, o servidor herda as credenciais do banco local.
+  process.loadEnvFile(".env.development");
+
   // Sobe o build de produção (gerado antes por `next build`) num grupo de
   // processos próprio, para que o teardown encerre o servidor por completo.
   const server = spawn("npx", ["next", "start", "-p", String(PORT)], {
